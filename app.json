@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "ReboCar",
+    "slug": "rebocar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F5A623"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.rebocar.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "ReboCar precisa da sua localização para encontrar guinchos próximos.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "ReboCar precisa da sua localização para rastreamento em tempo real.",
+        "NSCameraUsageDescription": "ReboCar precisa da câmera para fotografar o veículo.",
+        "NSPhotoLibraryUsageDescription": "ReboCar precisa acessar sua galeria de fotos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F5A623"
+      },
+      "package": "com.rebocar.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "VIBRATE"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "COLOQUE_SUA_GOOGLE_MAPS_API_KEY_AQUI"
+        }
+      }
+    },
+    "plugins": [
+      "expo-location",
+      [
+        "expo-notifications",
+        {
+          "color": "#F5A623"
+        }
+      ],
+      "expo-asset"
+    ]
+  }
+}
